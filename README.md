@@ -1,8 +1,8 @@
-# Motorq — Senior AE Software Engineer
+# Senior AE Software Engineer — 2 Open Positions
 
 Build products that turn connected vehicle data into real-world impact.
 
-[Motorq](https://www.motorq.com/) is a San Francisco Bay Area-based connected vehicle intelligence company. Talvant invites applications for **2 Senior AE Software Engineer / Senior Full Stack Engineer positions**.
+Talvant invites applications for a leading connected vehicle intelligence company.
 
 ## Role at a glance
 
@@ -29,7 +29,7 @@ Build products that turn connected vehicle data into real-world impact.
 
 ## Apply
 
-Email your CV to **[abhishek@talvant.in](mailto:abhishek@talvant.in)** with the subject **Motorq – Senior AE Software Engineer – Your Name**.
+Email your CV to **[abhishek@talvant.in](mailto:abhishek@talvant.in)** with the subject **Senior AE Software Engineer – Your Name**.
 
 Please include your current location, total and relevant Node.js/React experience, notice period, current and expected CTC, and GitHub/portfolio links if available.
 
